@@ -28,10 +28,11 @@ The game runs in the terminal and features a computer opponent that can identify
 ```text
 Tic-Tac-Toe/
 │
+├── LICENSE
+├── README.md
 ├── project.py
-├── test_project.py
 ├── requirements.txt
-└── README.md
+└── test_project.py
 ```
 
 ## ⚙️ Installation and Setup
